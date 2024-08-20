@@ -3,6 +3,7 @@
 # Rule
 - [[Git Rule]]
 - [[Gitmoji Convention]]
+- [[Prettier & ESLint]]
 
 # 문서
 - [[🔍 기능명세서]]
