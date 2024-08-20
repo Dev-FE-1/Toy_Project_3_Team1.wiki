@@ -2,7 +2,7 @@
 
 # Rule
 - [[Git Rule]]
-- [[Convention]]
+- [[Gitmoji Convention]]
 
 # 문서
 - [[🔍 기능명세서]]
