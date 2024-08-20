@@ -1,5 +1,16 @@
 ## Gitmoji 커밋 컨벤션
 
+
+| Emoji | Entity             | Code        | Description | Name      | Semver | 한국어 설명                        |
+|-------|--------------------|-------------|-------------|-----------|--------|-----------------------------------|
+| ✨    | `&#x2728;`         | `:sparkles:`| Feature     | Sparkles  | Minor  | 새로운 기능을 추가하고 배포  |
+| ☠️    | `&#x2620;&#xFE0F;` | `:skull:`   | Fix         | Skull     | Patch  | 버그 수정, 파일/폴더 이름 변경, 파일 삭제 |
+| 🔨    | `&#x1F528;`        | `:hammer:`  | Refactor    | Hammer    | None   | 기존 코드 개선 또는 재구성         |
+| 🐱    | `&#x1F431;`        | `:cat:`     | Chore       | Cat       | None   | 문서 업데이트, 패키지 매니저 수정 등 |
+| ⚗️    | `&#x2697;&#xFE0F;` | `:alembic:` | Test        | Alembic   | None   | 테스트 코드 추가 또는 리팩토링     |
+| 📝    | `&#x1F4DD;`        | `:memo:`    | Design      | Memo      | None   | 사용자 인터페이스 디자인 변경      |
+| 🍻    | `&#x1F37B;`        | `:beer:`    | Deploy      | Beer      | None   | 배포 관련 작업 수행                |
+
 - **emoji**: 커밋에 사용되는 실제 이모티콘입니다.
 - **entity**: HTML 문서에서 사용 가능한 이모티콘의 문자 엔티티 코드입니다.
 - **code**: Git 커밋 메시지에서 사용되는 이모티콘의 코드명입니다.
@@ -11,18 +22,6 @@
   - **MINOR (부가 기능 추가)**: 이전 버전과 호환되면서 새로운 기능이 추가됩니다.
   - **PATCH (패치)**: 이전 버전과 호환되면서 발생한 버그를 수정합니다.
   - **NONE (변경 없음)**: 기능적 변경이 없으며, 주로 문서 작업이나 종속성 업데이트 같은 비기능적 작업에 사용됩니다.
-
-
-| Emoji | Entity         | Code        | Description | Name      | Semver |
-|-------|----------------|-------------|-------------|-----------|--------|
-| ✨    | `&#x2728;`     | `:sparkles:`| Feature     | Sparkles  | Minor  |
-| ☠️    | `&#x2620;&#xFE0F;` | `:skull:`  | Fix         | Skull     | Patch  |
-| 🔨    | `&#x1F528;`    | `:hammer:`  | Refactor    | Hammer    | None   |
-| 🐱    | `&#x1F431;`    | `:cat:`     | Chore       | Cat       | None   |
-| ⚗️    | `&#x2697;&#xFE0F;`| `:alembic:`| Test        | Alembic   | None   |
-| 📝    | `&#x1F4DD;`    | `:memo:`    | Design      | Memo      | None   |
-| 🍻    | `&#x1F37B;`    | `:beer:`    | Deploy      | Beer      | None   |
-
 
 
 
