@@ -3,7 +3,9 @@
 # Rule
 - [[Git Rule]]
 - [[Gitmoji Convention]]
+- [[Naming Convention]]
 - [[Prettier & ESLint]]
+
 
 # 문서
 - [[📁 폴더구조]]
