@@ -1,5 +1,5 @@
 
-<img src="https://github.com/user-attachments/assets/ac8c30e3-8421-423b-850f-ab6466a515b6" width="800px" />
+<img src="https://github.com/user-attachments/assets/ef3e7490-a0b2-44f2-b268-fa7b9c233790" width="800px" />
 
 <br/>
 <br/>
@@ -9,14 +9,17 @@
 import React, { useState, useEffect } from 'react';
 import styled from '@emotion/styled';
 
+// 리터럴 타입 정의
+type developerName = 'susan' | 'bell' | 'alex' | 'john';
+
 // Props 인터페이스 정의
-interface IFormProps {
-	name: string;
+interface FormProps {
+	name: developerName;
 	age: number;
 }
 
 // 폼 컴포넌트 예시
-const ExampleForm = ({ name, age }: IFormProps) => {
+const ExampleForm = ({ name, age }: FormProps) => {
 	const [formData, setFormData] = useState({ name, age: age.toString() });
 
 	// 폼 데이터 변경 핸들러
@@ -32,6 +35,7 @@ const ExampleForm = ({ name, age }: IFormProps) => {
 
 	return (
 		<StyledContainer>
+			<img src="" alt="" />
 			<div className="title">예제 폼</div>
 			<div className="formBody">
 				<input name="name" type="text" value={formData.name} onChange={handleChange} />
@@ -48,7 +52,7 @@ const ExampleForm = ({ name, age }: IFormProps) => {
 // export default 위치
 export default ExampleForm;
 
-// 스타일 컴포넌트 예시
+// Emotion 예시: 컴포넌트 그룹핑 시 'Container' 혹은 '~Container' 접미사 사용이 가능합니다.
 const StyledContainer = styled.div`
 	.title {
 		padding: 23px 0;
@@ -64,5 +68,7 @@ const StyledContainer = styled.div`
 		}
 	}
 `;
+
+
 
 ```
