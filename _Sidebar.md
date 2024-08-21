@@ -1,10 +1,11 @@
 # [[ Home ]]
 
-# Rule
-- [[Git Rule]]
-- [[Gitmoji Convention]]
-- [[Naming Convention]]
+# 규칙
+- [[Git 규칙]]
+- [[깃 이모지 컨벤션]]
+- [[파일 네이밍 규칙]]
 - [[Prettier & ESLint]]
+- [[React 컴포넌트 개발 가이드]]
 
 
 # 문서
